@@ -60,9 +60,11 @@ Another aspect of the course I like is that students see their machine-learning 
 ## Projects
 ---
 This course engages students with group driven projects and presentations   
-[Please visit the project summary listing for Spring 2023](/mbed_dl/projects_s23)  
-[Please visit the project summary listing for Fall 2023](/mbed_dl/projects_f23)  
-[Please visit the project summary listing for Fall 2024](/mbed_dl/projects_f24)  
+[Please visit the project summary listing for Spring 2023](/mbed_dl/projects_s23)     
+[Please visit the project summary listing for Fall 2023](/mbed_dl/projects_f23)     
+[Please visit the project summary listing for Fall 2024](/mbed_dl/projects_f24)   
+[Please visit the project summary listing for Fall 2025](/mbed_dl/projects_f25)   
+[Please visit the project summary listing for Fall 2026](/mbed_dl/projects_f26)    
 
 #### Acknowledgment
 ---
