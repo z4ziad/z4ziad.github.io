@@ -17,7 +17,7 @@ In this Fall 2026 offering of the Embedded ML course, I implemented the followin
 * I allowed the students to use agentic AI for project development as long as they cited it. The rationale is that students still need to collect and clean their own data, develop ML models, deploy them, and physically test their accuracy on the hardware. Thus, project complexity remained the same as in previous iterations of the course, but project packaging, UI, and glue code improved.
 
 ### Projects Highlights:
-Overall, students responded positively to the changes, and as always, I loved the energy and excitement they brought to their projects. A couple of projects worth highlighting:  
+Overall, students responded positively to the changes, and as always, I loved the energy and excitement they brought to their projects. To highlight just a couple of projects among many excellent ones:  
 
 * [**TailWatch,**](/2026-12-27-tailwatch/) where students cropped images around the horizon before feeding them to an object detection model to detect cars farther out to alert bicyclists. The project was inspired by the [Copilot device, made by Velo](http://velo.ai) that is being developed in Pittsburgh.  
 * [**Music Instrument Detector,**](/2026-12-27-instrument_detector) where students built their own multi-label audio classification model to classify multiple music instruments simultaneously.
