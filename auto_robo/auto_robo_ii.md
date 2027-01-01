@@ -18,5 +18,9 @@ I intentionally made this course an open project course so students can apply th
 
 ## Students Projects
 ---
-* Coming soon...
+[Fall 2025](/auto_robo/projects_f25/)
+
+# Robot Learning Polocies, Fall 2026
+In Fall 2026, the changed the topic to Robot Learning Policies. See my blog post [here](/2026-12-31-auto-robo-ii-update-f26). 
+
 
